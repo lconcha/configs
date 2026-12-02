@@ -3,7 +3,8 @@
 apt install rpcbind nfs-common autofs
 
 
-masterFilesDir=.
+scriptDir=$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")
+masterFilesDir=${scriptDir}
 
 fmrilab_misc=${masterFilesDir}/fmrilab_auto.misc
 fmrilab_home=${masterFilesDir}/fmrilab_auto.home
@@ -46,5 +47,8 @@ echo "Reiniciando servicios"
 echo "-- cachefilesd"
 service cachefilesd restart
 echo "-- autofs"
+echo "Force unmounting everything inside /misc"
+umount -flv /misc/*
 service autofs reload
 service autofs restart
+echo "Done".

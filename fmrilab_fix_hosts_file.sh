@@ -1,7 +1,13 @@
 #!/bin/bash
 
+scriptDir=$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")
+fullHosts=${scriptDir}/fmrilab_hosts.txt
 
-fullHosts=./fmrilab_hosts.txt
+
+if [ ! -r "$fullHosts" ]; then
+  echo "ERROR: cannot read $fullHosts" >&2
+  exit 1
+fi
 
 tmphosts=/tmp/tmphosts_$$
 
