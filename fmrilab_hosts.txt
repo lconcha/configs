@@ -91,6 +91,9 @@
 172.24.220.204  decker.enesjuriquilla.unam.mx   decker
 172.24.220.205	dorrance.enesjuriquilla.unam.mx	dorrance
 
+# Unidad de cómputo
+172.24.220.133  ldapserver.inb.unam.mx  ldapserver  ldap
+
 # The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
 fe00::0 ip6-localnet
