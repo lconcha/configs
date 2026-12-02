@@ -75,8 +75,6 @@ ridelim -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 ridelim:/datos/ri
 ernst -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 ernst:/datos/ernst
 ernst2 -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 ernst:/datos/ernst2
 rhesus -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 rhesus:/datos/rhesus
-sherrington -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 sherrington:/datos/sherrington
-sherrington2 -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 sherrington:/datos/sherrington2
 tamesis  -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 tamesis:/datos/tamesis
 tamesis2 -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 tamesis:/datos/tamesis2
 tesla1   -rw,soft,intr,timeo=30,retrans=2,rsize=8192,wsize=8192 tesla:/datos/tesla1
