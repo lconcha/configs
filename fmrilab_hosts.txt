@@ -65,6 +65,7 @@
 # Lab Flor/C-14
 172.24.220.141  milagros.inb.unam.mx    milagros
 172.24.220.142  esperanza.inb.unam.mx   esperanza
+
 #
 # URRA
 172.24.220.191  purcell.inb.unam.mx     purcell
@@ -82,6 +83,8 @@
 #
 # Lab B03 Merlin
 172.24.220.51   tamesis.inb.unam.mx    tamesis
+172.24.220.52   pendle.inb.unam.mx     pendle
+
 #
 # ENES Raul Paredes
 172.24.220.203	hanger.enesjuriquilla.unam.mx	hanger
