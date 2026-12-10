@@ -94,6 +94,7 @@
 # Unidad de cómputo
 172.24.220.240  ldapserver.inb.unam.mx  ldapserver  ldap
 172.24.220.241  slurmserver.inb.unam.mx slurmserver slurm
+172.24.220.242  loginserver.inb.unam.mx loginserver
 
 # The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
