@@ -1,10 +1,8 @@
 # Lab Merchant/B-15
-172.24.60.129   mountcastle.inb.unam.mx mountcastle
 172.24.220.87   evarts.inb.unam.mx      evarts
 #
 # Lab Barrios/C-12
 172.24.220.91   jasper.inb.unam.mx      jasper
-172.24.80.71    shaftoe.inb.unam.mx     shaftoe
 172.24.220.93   cannabis.inb.unam.mx    cannabis
 172.24.220.94   claustrum.inb.unam.mx   claustrum
 172.24.220.95   arwen.inb.unam.mx       arwen
@@ -29,7 +27,6 @@
 172.24.220.120  gauss.inb.unam.mx       gauss
 172.24.220.121  hahn.inb.unam.mx        hahn
 172.24.220.122  carr.inb.unam.mx        carr
-172.24.220.123  sherrington.inb.unam.mx sherrington
 172.24.220.124  damadian.inb.unam.mx 	damadian
 172.24.220.125  ernst.inb.unam.mx       ernst
 172.24.220.126	nyquist.inb.unam.mx	    nyquist
@@ -95,6 +92,9 @@
 172.24.220.240  ldapserver.inb.unam.mx  ldapserver  ldap
 172.24.220.241  slurmserver.inb.unam.mx slurmserver slurm
 172.24.220.242  loginserver.inb.unam.mx loginserver
+172.24.220.243  adminserver.inb.unam.mx adminserver
+172.24.220.253  truenas.inb.unam.mx     truenas
+
 
 # The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
